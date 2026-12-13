@@ -7,3 +7,4 @@ __pycache__/
 models/*
 !models/.gitkeep
 !models/*_model_card.json
+!models/*_meta.json

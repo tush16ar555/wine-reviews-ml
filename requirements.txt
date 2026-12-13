@@ -1,11 +1,14 @@
-pandas>=2.0
-pyarrow>=14
+# Pinned to the versions the saved models were trained with
+pandas==3.0.5
+scikit-learn==1.10.0
+lightgbm==4.7.0
+pyarrow
 numpy
-scikit-learn>=1.3
+scipy
+joblib
 matplotlib
 seaborn
 plotly
+kaleido
 jupyter
 streamlit
-scipy
-joblib

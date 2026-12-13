@@ -4,6 +4,13 @@ An end-to-end data science project on about 120k professional wine reviews from 
 
 > Status: work in progress. Exploration is done. The models, app and report are being added.
 
+## Model results
+| Task | Model | Result |
+|---|---|---|
+| Predict points (80-100) | TF-IDF + categorical encoders + LightGBM | MAE **1.07 pts**, R² **0.80**, 86% within ±2 pts |
+| Predict price | same pipeline on log price | median error **18%**, MAE \$9.55, 64% within 25% (weak above \$150) |
+| Similar wines | TF-IDF cosine similarity with filters | see `04_recommender.ipynb` |
+
 ## Highlights so far
 | | |
 |---|---|

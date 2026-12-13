@@ -1,0 +1,30 @@
+{
+  "model": "LightGBM: text + metadata",
+  "target": "points",
+  "input_columns": [
+    "description",
+    "country",
+    "province",
+    "variety",
+    "taster_name",
+    "winery",
+    "region_1",
+    "log_price",
+    "vintage",
+    "desc_len"
+  ],
+  "input_notes": "Missing categories as 'Unknown'; log_price = log1p(price) or NaN; desc_len = number of words in description; vintage may be NaN.",
+  "test_metrics": {
+    "RMSE": 1.3677,
+    "MAE": 1.0671,
+    "R²": 0.8025,
+    "within ±2 pts": 0.862
+  },
+  "test_rows": 23986,
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.10.0",
+    "lightgbm": "4.7.0",
+    "pandas": "3.0.5"
+  }
+}

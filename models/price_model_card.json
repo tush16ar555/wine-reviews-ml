@@ -1,0 +1,30 @@
+{
+  "model": "LightGBM: text + metadata",
+  "target": "log_price (log1p of USD price); apply np.expm1 to predictions",
+  "input_columns": [
+    "description",
+    "country",
+    "province",
+    "variety",
+    "taster_name",
+    "winery",
+    "region_1",
+    "points",
+    "vintage",
+    "desc_len"
+  ],
+  "input_notes": "Missing categories as 'Unknown'; desc_len = number of words in description; vintage may be NaN.",
+  "test_metrics": {
+    "R² (log price)": 0.7762,
+    "MAE ($)": 9.5508,
+    "median abs % error": 0.1804,
+    "within 25%": 0.64
+  },
+  "test_rows": 22308,
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.10.0",
+    "lightgbm": "4.7.0",
+    "pandas": "3.0.5"
+  }
+}

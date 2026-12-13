@@ -20,7 +20,7 @@ The full walkthrough is in [`notebooks/01_eda.ipynb`](notebooks/01_eda.ipynb).
 ```
 data/processed/wines.parquet   cleaned dataset (119,928 reviews)
 notebooks/01_eda.ipynb         exploration and findings
-notebooks/02_*                 models (points/price, variety, recommender)
+notebooks/02-04_*              models (points/price, variety, recommender)
 src/wine/                      reusable code (cleaning, features, models)
 app/                           Streamlit app
 reports/figures/               saved charts

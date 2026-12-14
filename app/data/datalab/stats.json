@@ -1,0 +1,95 @@
+{
+  "data": {
+    "clean_rows": 119928,
+    "price_missing_share": 0.06996698018811287,
+    "vintage_missing_share": 0.035713094523380694,
+    "critic_unknown_share": 0.20775798812620905,
+    "r_words_points": 0.5218228181794277,
+    "r_logprice_points": 0.6169703899233535,
+    "raw_rows_130k": 129971,
+    "duplicates_removed": 9983,
+    "dropped_no_country_or_variety": 60
+  },
+  "overlap_150k": {
+    "rows_150k": 150930,
+    "unique_reviews_150k": 97821,
+    "duplicate_rows_150k": 53109,
+    "unique_reviews_130k_clean": 119895,
+    "shared_reviews": 48344,
+    "only_in_150k": 49477,
+    "only_in_130k": 71551,
+    "columns_150k": [
+      "country",
+      "description",
+      "designation",
+      "points",
+      "price",
+      "province",
+      "region_1",
+      "region_2",
+      "variety",
+      "winery"
+    ],
+    "columns_missing_in_150k": [
+      "taster_name",
+      "taster_twitter_handle",
+      "title"
+    ],
+    "same_points_share": 0.999855204368691,
+    "same_price_share": 0.9996821288286447
+  },
+  "points_baselines": [
+    [
+      "Mean (no model)",
+      2.523,
+      0.0
+    ],
+    [
+      "Ridge: metadata only",
+      1.56,
+      0.589
+    ],
+    [
+      "Ridge: text only",
+      1.342,
+      0.693
+    ],
+    [
+      "Ridge: text + metadata",
+      1.121,
+      0.785
+    ],
+    [
+      "LightGBM: text + metadata",
+      1.067,
+      0.803
+    ]
+  ],
+  "price_baselines": [
+    [
+      "Median price (no model)",
+      18.85,
+      0.444
+    ],
+    [
+      "Ridge: metadata only",
+      10.93,
+      0.216
+    ],
+    [
+      "Ridge: text only",
+      14.08,
+      0.295
+    ],
+    [
+      "Ridge: text + metadata",
+      10.35,
+      0.201
+    ],
+    [
+      "LightGBM: text + metadata",
+      9.55,
+      0.18
+    ]
+  ]
+}

@@ -1,0 +1,8 @@
+# Notebooks, figures and tests, on top of the app runtime
+-r requirements.txt
+matplotlib
+seaborn
+kaleido
+jupyter
+pytest
+playwright

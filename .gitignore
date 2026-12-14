@@ -4,7 +4,5 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
-models/*
-!models/.gitkeep
-!models/*_model_card.json
-!models/*_meta.json
+# models/ is committed: the app loads these files (largest is 21 MB)
+.pytest_cache/

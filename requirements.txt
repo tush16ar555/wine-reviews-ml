@@ -1,14 +1,11 @@
-# Pinned to the versions the saved models were trained with
+# App runtime (Streamlit Community Cloud installs this file; pick Python 3.13).
+# Pinned to the versions the saved models were trained with.
 pandas==3.0.5
 scikit-learn==1.10.0
 lightgbm==4.7.0
-pyarrow
 numpy
 scipy
+pyarrow
 joblib
-matplotlib
-seaborn
 plotly
-kaleido
-jupyter
-streamlit
+streamlit==1.68.0
